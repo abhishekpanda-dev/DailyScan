@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "DevLog",
+  "version": "1.0.0",
+  "description": "Track what you actually did today.",
+  "permissions": ["tabs", "activeTab", "storage", "alarms", "scripting", "idle"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.ts"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.ts"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "DevLog"
+  }
+}

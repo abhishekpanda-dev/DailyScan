@@ -1,0 +1,15 @@
+{
+  "name": "devlog-extension",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "vite build",
+    "watch": "vite build --watch"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.26",
+    "@types/chrome": "^0.0.282",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11"
+  }
+}
